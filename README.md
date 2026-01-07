@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZANDRA</title>
+    
 </head>
 <body background="GIF.png">
     <h1 style="font-size: 40px;">ABOUT ME</h1>
